@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d38iyljcv7ug2"]
+
+[ext_resource type="PackedScene" uid="uid://cnii1wkw8f0pw" path="res://entilies/player.tscn" id="1_p4q3o"]
+[ext_resource type="PackedScene" uid="uid://bptrtrpjol7iy" path="res://scnes/terreno.tscn" id="2_cowil"]
+
+[node name="game" type="Node2D" unique_id=604387966]
+
+[node name="Player" parent="." unique_id=875094973 instance=ExtResource("1_p4q3o")]
+position = Vector2(569, 318)
+
+[node name="Terreno" parent="." unique_id=2044408390 instance=ExtResource("2_cowil")]
