@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bptrtrpjol7iy" path="res://scnes/terreno.tscn" id="2_cowil"]
 [ext_resource type="Script" uid="uid://bjjmp0c542l3y" path="res://scripts/player.gd" id="2_ltyl7"]
 [ext_resource type="PackedScene" uid="uid://c8ftlwcouns4l" path="res://scripts/camera_2d.tscn" id="3_cowil"]
+[ext_resource type="PackedScene" uid="uid://bqw2wi55fbpum" path="res://entilies/area_2d.tscn" id="5_obgos"]
 
 [node name="game" type="Node2D" unique_id=604387966]
 metadata/_edit_vertical_guides_ = [-1.0, 1152.0, 1203.0, -44.0]
@@ -20,3 +21,6 @@ limit_left = -44
 limit_top = -2
 limit_right = 1193
 limit_bottom = 655
+
+[node name="Area2D" parent="." unique_id=1272517976 instance=ExtResource("5_obgos")]
+position = Vector2(497, 276)

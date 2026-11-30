@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bqw2wi55fbpum"]
+
+[ext_resource type="Script" uid="uid://c1x7nfh4pau7p" path="res://scripts/area_2d.gd" id="1_1ku3y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mgh3t"]
+size = Vector2(45, 30)
+
+[node name="Area2D" type="Area2D" unique_id=1272517976]
+script = ExtResource("1_1ku3y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1528591196]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_mgh3t")
+
+[node name="Label" type="Label" parent="." unique_id=1167039770]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -103.5
+offset_right = 103.5
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Bem Vindo a Steel Ball Run"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
