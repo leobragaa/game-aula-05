@@ -2,10 +2,21 @@
 
 [ext_resource type="PackedScene" uid="uid://cnii1wkw8f0pw" path="res://entilies/player.tscn" id="1_p4q3o"]
 [ext_resource type="PackedScene" uid="uid://bptrtrpjol7iy" path="res://scnes/terreno.tscn" id="2_cowil"]
+[ext_resource type="Script" uid="uid://bjjmp0c542l3y" path="res://scripts/player.gd" id="2_ltyl7"]
+[ext_resource type="PackedScene" uid="uid://c8ftlwcouns4l" path="res://scripts/camera_2d.tscn" id="3_cowil"]
 
 [node name="game" type="Node2D" unique_id=604387966]
+metadata/_edit_vertical_guides_ = [-1.0, 1152.0]
+metadata/_edit_horizontal_guides_ = [656.0, 0.0]
 
 [node name="Player" parent="." unique_id=875094973 instance=ExtResource("1_p4q3o")]
 position = Vector2(569, 318)
+script = ExtResource("2_ltyl7")
 
 [node name="Terreno" parent="." unique_id=2044408390 instance=ExtResource("2_cowil")]
+
+[node name="Camera2D" parent="." unique_id=953347003 instance=ExtResource("3_cowil")]
+limit_left = 1153
+limit_top = 0
+limit_right = -1
+limit_bottom = 656

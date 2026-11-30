@@ -2,7 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://b6sl2hwmndl7b" path="res://sprites/personagem.png" id="1_m5ml0"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_mgh3t"]
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_obgos"]
+points = PackedVector2Array(5, -1, 5, -1, 6, 1, 6, 3, 5, 4, 4, 7, 3, 8, -1, 8, -3, 8, -4, 7, -6, 3, -6, 1, -5, 0, -5, -1, -5, -3, -5, -5, -3, -7, 3, -7, 5, -5, 5, -3)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v0j0o"]
 atlas = ExtResource("1_m5ml0")
@@ -114,7 +115,7 @@ animations = [{
 [node name="Player" type="CharacterBody2D" unique_id=875094973]
 
 [node name="HitBox" type="CollisionShape2D" parent="." unique_id=1997799888]
-shape = SubResource("CircleShape2D_mgh3t")
+shape = SubResource("ConvexPolygonShape2D_obgos")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2072373710]
 z_index = 1
