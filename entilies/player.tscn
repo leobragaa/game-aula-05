@@ -70,7 +70,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"move_down",
-"speed": 5.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -87,7 +87,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"move_up",
-"speed": 5.0
+"speed": 8.0
 }, {
 "frames": [],
 "loop": 1,
@@ -109,7 +109,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"run",
-"speed": 5.0
+"speed": 8.0
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=875094973]
@@ -121,4 +121,4 @@ shape = SubResource("ConvexPolygonShape2D_obgos")
 z_index = 1
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_7wtrx")
-animation = &"move_down"
+animation = &"run"

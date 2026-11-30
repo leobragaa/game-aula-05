@@ -6,7 +6,13 @@ extends CharacterBody2D
 func _physics_process(delta: float) -> void:
 	
 	var direction := Input.get_vector("left", "right", "up", "down")
-	velocity = direction * velocidade
+	var running = Input.is_action_pressed("shift")
+	
+	if running:
+		velocity = (direction * velocidade) * 1.80
+	else:
+		velocity = direction * velocidade
+	
 	move_and_slide()
 	
 	if direction == Vector2.ZERO:
@@ -25,5 +31,5 @@ func _physics_process(delta: float) -> void:
 			anim.play("move_down")
 		else:
 			anim.play("move_up")
-
+	
 	
