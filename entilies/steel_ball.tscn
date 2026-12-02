@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://dre8g8c2a2adf"]
+
+[ext_resource type="Script" uid="uid://bctjdfhlcj51f" path="res://scripts/steel_ball.gd" id="1_20l6n"]
+[ext_resource type="Texture2D" uid="uid://cg6mrs1fyuqm2" path="res://sprites/steelball.png" id="1_p12wx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mgh3t"]
+radius = 2.7169628
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20l6n"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(0, 0, 310, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4im7"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(310, 0, 310, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q413u"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(620, 0, 310, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjnvd"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(930, 0, 310, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5onkl"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(1240, 0, 310, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u282t"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(1550, 0, 310, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h77mx"]
+atlas = ExtResource("1_p12wx")
+region = Rect2(1860, 0, 310, 545)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mgh3t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_20l6n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u4im7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q413u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjnvd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5onkl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u282t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h77mx")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[node name="SteelBall" type="Area2D" unique_id=1066824049]
+script = ExtResource("1_20l6n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=217332310]
+scale = Vector2(-6.5122156, -5.310781)
+shape = SubResource("CircleShape2D_mgh3t")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1697007589]
+position = Vector2(-3.8146973e-06, -6)
+scale = Vector2(0.066129036, 0.04724771)
+sprite_frames = SubResource("SpriteFrames_mgh3t")
+autoplay = "default"
+frame_progress = 0.5031958

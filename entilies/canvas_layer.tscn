@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://cgeepmlstbylb"]
+
+[ext_resource type="Script" uid="uid://byu6a81woiigq" path="res://scripts/canvas_layer.gd" id="1_47sih"]
+[ext_resource type="Texture2D" uid="uid://cg6mrs1fyuqm2" path="res://sprites/steelball.png" id="2_mcwh1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qdya"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(0, 0, 310, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvb58"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(310, 0, 310, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lp8x0"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(620, 0, 310, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fdn86"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(930, 0, 310, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_seg7m"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(1240, 0, 310, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2tq6a"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(1550, 0, 310, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ceo5s"]
+atlas = ExtResource("2_mcwh1")
+region = Rect2(1860, 0, 310, 724)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eip6h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qdya")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bvb58")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lp8x0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fdn86")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_seg7m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2tq6a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ceo5s")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1551510872]
+script = ExtResource("1_47sih")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2108406631]
+position = Vector2(32, 33)
+scale = Vector2(0.13345446, 0.102174215)
+sprite_frames = SubResource("SpriteFrames_eip6h")
+
+[node name="ColetadosSteel" type="Label" parent="." unique_id=1226530128]
+offset_left = 64.0
+offset_top = 22.0
+offset_right = 104.0
+offset_bottom = 45.0
+
+[node name="Tempo" type="Label" parent="." unique_id=46381227]
+offset_left = 587.0
+offset_top = 5.0
+offset_right = 627.0
+offset_bottom = 28.0
+
+[node name="ResultadoFinal" type="Label" parent="." unique_id=1512786078]
+offset_left = 546.0
+offset_top = 296.0
+offset_right = 586.0
+offset_bottom = 319.0
+
+[node name="BotaoReiniciar" type="Button" parent="." unique_id=1867559221]
+offset_left = 527.0
+offset_top = 332.0
+offset_right = 535.0
+offset_bottom = 340.0
+text = "REINICIAR"

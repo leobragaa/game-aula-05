@@ -10,6 +10,7 @@ Atividade realizada para aprendizado da movimentação no estilo top-down
 
 ## SPRITES
 
-| Nome      | Link                       |
-| --------- | -------------------------- |
-| Tiny Town | kenney.nl/assets/tiny-town |
+| Nome       | Link                                                    |
+| ---------- | ------------------------------------------------------- |
+| Tiny Town  | https://kenney.nl/assets/tiny-town                      |
+| Steel Ball | https://www.newgrounds.com/art/view/falconsm/steel-ball |
