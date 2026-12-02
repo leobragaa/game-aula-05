@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://dre8g8c2a2adf"]
 
+[ext_resource type="Script" uid="uid://bctjdfhlcj51f" path="res://scripts/steel_ball.gd" id="1_20l6n"]
 [ext_resource type="Texture2D" uid="uid://cg6mrs1fyuqm2" path="res://sprites/steelball.png" id="1_p12wx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mgh3t"]
-radius = 6.920346
+radius = 2.7169628
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_20l6n"]
 atlas = ExtResource("1_p12wx")
@@ -68,14 +69,15 @@ animations = [{
 }]
 
 [node name="SteelBall" type="Area2D" unique_id=1066824049]
+script = ExtResource("1_20l6n")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=217332310]
 scale = Vector2(-6.5122156, -5.310781)
 shape = SubResource("CircleShape2D_mgh3t")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1697007589]
-position = Vector2(-1.1920929e-07, -20)
-scale = Vector2(0.27419356, 0.21559633)
+position = Vector2(-3.8146973e-06, -6)
+scale = Vector2(0.066129036, 0.04724771)
 sprite_frames = SubResource("SpriteFrames_mgh3t")
 autoplay = "default"
 frame_progress = 0.5031958
