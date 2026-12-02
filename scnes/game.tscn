@@ -34,5 +34,6 @@ position = Vector2(497, 276)
 [node name="SteelBall" parent="." unique_id=1066824049 instance=ExtResource("6_x2eju")]
 position = Vector2(335, 307)
 scale = Vector2(0.09788438, 0.10544788)
+script = null
 
 [node name="Timer" type="Timer" parent="." unique_id=1639011562]
